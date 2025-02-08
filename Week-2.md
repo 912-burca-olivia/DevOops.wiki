@@ -18,23 +18,30 @@ first week as a team of 5.
 - go version
 
 
-## Refactoring
-Function	            Responsibility
+# Refactoring
 
-database.go:
-connectDB()	            Establishes a connection to the SQLite database
-fetchMessages()	        Fetches timeline messages from the database
 
-handlers.go:
-timelineHandler()	    Handles the / route, fetches messages, and returns response
-writeJSONResponse()	    Formats and sends JSON responses
+## 📂 database.go
+| Function        | Responsibility                                      |
+|---------------|--------------------------------------------------|
+| `connectDB()`   | Establishes a connection to the SQLite database |
+| `fetchMessages()` | Fetches timeline messages from the database |
 
-server.go:
-initializeRouter()	    Registers all HTTP routes  
-startServer()	        Starts the HTTP server on port 8080
+## 📂 handlers.go
+| Function           | Responsibility                                      |
+|------------------|--------------------------------------------------|
+| `timelineHandler()`  | Handles the `/` route, fetches messages, and returns response |
+| `writeJSONResponse()` | Formats and sends JSON responses |
 
-main.go:
-main()	                Calls startServer() to launch the application
+## 📂 server.go
+| Function           | Responsibility                                      |
+|------------------|--------------------------------------------------|
+| `initializeRouter()` | Registers all HTTP routes |
+| `startServer()`     | Starts the HTTP server on port 8080 |
 
+## 📂 main.go
+| Function  | Responsibility                                      |
+|---------|--------------------------------------------------|
+| `main()`  | Calls `startServer()` to launch the application |
 
 ## Docker
