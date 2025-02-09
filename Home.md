@@ -8,3 +8,4 @@ Welcome to the DevOops wiki!
 
 - [[Extensions | Extensions]]
 - [[Tools | Tools]]
+- [Go docker image tutorial](https://docs.docker.com/guides/golang/build-images/) 
