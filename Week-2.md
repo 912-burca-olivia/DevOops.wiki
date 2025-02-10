@@ -5,6 +5,10 @@ first week as a team of 5.
 - dependency free 
 - interest in learning Go (new language for all)
 
+after working with it for 1 weekend...
+- granularity for catching errors is solid
+- refactored methods worked immediately which is rare! (save for human error)
+
 * need both Go and Gorilla (equi. of Flask)
 
 ## Steps for installing go:
