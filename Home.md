@@ -8,4 +8,7 @@ Welcome to the DevOops wiki!
 
 - [[Extensions | Extensions]]
 - [[Tools | Tools]]
-- [Go docker image tutorial](https://docs.docker.com/guides/golang/build-images/) 
+- [Go docker image tutorial](https://docs.docker.com/guides/golang/build-images/)
+- If you want to run the python test, you can use this
+  `python -c"from refactored_python_tests import <The_test_you_want>; <The_test_you_want()>" `
+- To set up a quick python environment you can use this tutorial: [link](https://www.freecodecamp.org/news/how-to-setup-virtual-environments-in-python/)
