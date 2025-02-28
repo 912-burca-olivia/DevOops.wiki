@@ -13,4 +13,4 @@ Welcome to the DevOops wiki!
   `python -c"from refactored_python_tests import <The_test_you_want>; <The_test_you_want()>" `
 - To set up a quick python environment you can use this tutorial: [link](https://www.freecodecamp.org/news/how-to-setup-virtual-environments-in-python/)
 
-- For a new release to reference the right tag. Add ´>DevOops git:(main) git tag v4.1 && git push origin v4.1>´
+- For a new release to reference the right tag. Add ´<DevOops git:(main) git tag v4.1 && git push origin v4.1>´
